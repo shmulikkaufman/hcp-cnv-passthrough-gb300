@@ -11,3 +11,5 @@ pull-secret.json
 rdma-gb300.html
 # Local Python test artifacts
 __pycache__/
+# personal task tracker — lives in private repo shmulikkaufman/tasks
+TASKS.md
